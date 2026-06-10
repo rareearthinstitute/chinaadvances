@@ -1,0 +1,1461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PRC Country Intelligence — Ecuador · Bolivia · Guatemala | Rare Earth Institute</title>
+<style>
+/* ─────────────────────────────────────────
+   HOMEPAGE TOKEN SYSTEM (matched to v3)
+───────────────────────────────────────── */
+:root {
+  --bg:          #0b0c0e;
+  --bg-card:     #111215;
+  --bg-card-hover: #16181c;
+  --border:      rgba(255,255,255,0.08);
+  --border-mid:  rgba(255,255,255,0.12);
+  --border-active: rgba(255,255,255,0.22);
+  --red:         #c41e2a;
+  --red-dim:     rgba(196,30,42,0.15);
+  --red-border:  rgba(196,30,42,0.35);
+  --amber:       #b8860b;
+  --amber-dim:   rgba(184,134,11,0.12);
+  --amber-border:rgba(184,134,11,0.3);
+  --green:       #1a6b3c;
+  --green-dim:   rgba(26,107,60,0.12);
+  --green-border:rgba(26,107,60,0.3);
+  --text-primary:   #f0f0f0;
+  --text-secondary: #9a9da6;
+  --text-muted:     #5a5d66;
+  --text-tag:       #c8cad0;
+  --mono:        'SF Mono','Fira Mono','Consolas',monospace;
+  --sans:        -apple-system,'Helvetica Neue',Arial,sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--sans);
+  background: var(--bg);
+  color: var(--text-primary);
+  font-size: 15px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ─── NAV (matches homepage) ─── */
+.site-nav {
+  position: sticky;
+  top: 0;
+  z-index: 200;
+  background: rgba(11,12,14,0.92);
+  border-bottom: 1px solid var(--border);
+  backdrop-filter: blur(12px);
+}
+.nav-inner {
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 0 32px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+.nav-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+.nav-brand-mark {
+  width: 26px; height: 26px;
+  border: 1.5px solid rgba(196,30,42,0.7);
+  display: flex; align-items: center; justify-content: center;
+}
+.nav-brand-mark span {
+  font-family: var(--mono);
+  font-size: 9px;
+  font-weight: 600;
+  color: var(--red);
+  letter-spacing: -0.02em;
+}
+.nav-brand-name {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  color: rgba(240,240,240,0.75);
+}
+.nav-links {
+  display: flex;
+  gap: 0;
+  list-style: none;
+}
+.nav-links a {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+  text-decoration: none;
+  padding: 0 14px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  border-bottom: 2px solid transparent;
+  transition: color 0.15s, border-color 0.15s;
+}
+.nav-links a:hover { color: var(--text-primary); }
+.nav-links a.active { color: var(--text-primary); border-bottom-color: var(--red); }
+.nav-right {
+  font-family: var(--mono);
+  font-size: 10px;
+  color: var(--text-muted);
+  letter-spacing: 0.06em;
+  flex-shrink: 0;
+}
+
+/* ─── TICKER (matches homepage marquee) ─── */
+.ticker-wrap {
+  overflow: hidden;
+  border-bottom: 1px solid var(--border);
+  background: var(--bg-card);
+  height: 34px;
+  display: flex;
+  align-items: center;
+}
+.ticker-track {
+  display: flex;
+  gap: 0;
+  animation: ticker 38s linear infinite;
+  white-space: nowrap;
+}
+.ticker-track:hover { animation-play-state: paused; }
+.ticker-item {
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  padding: 0 28px;
+}
+.ticker-item span {
+  color: var(--red);
+  margin-right: 10px;
+  font-size: 8px;
+}
+@keyframes ticker {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+/* ─── PAGE HERO ─── */
+.page-hero {
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 64px 32px 52px;
+  border-bottom: 1px solid var(--border);
+}
+.hero-eyebrow {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--red);
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.hero-eyebrow::after {
+  content: '';
+  width: 32px; height: 1px;
+  background: var(--red);
+  opacity: 0.5;
+}
+.page-hero h1 {
+  font-size: clamp(28px, 4vw, 48px);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+}
+.page-hero h1 em {
+  font-style: italic;
+  font-weight: 300;
+  color: var(--text-secondary);
+}
+.hero-sub {
+  margin-top: 20px;
+  font-size: 15px;
+  color: var(--text-secondary);
+  max-width: 680px;
+  line-height: 1.7;
+}
+.hero-stats {
+  display: flex;
+  gap: 40px;
+  margin-top: 36px;
+  flex-wrap: wrap;
+}
+.stat-item { }
+.stat-num {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--text-primary);
+  letter-spacing: -0.02em;
+  line-height: 1;
+}
+.stat-num .unit {
+  font-size: 16px;
+  font-weight: 400;
+  color: var(--text-secondary);
+}
+.stat-label {
+  font-size: 11px;
+  color: var(--text-muted);
+  margin-top: 4px;
+  letter-spacing: 0.04em;
+  max-width: 140px;
+  line-height: 1.4;
+}
+
+/* ─── COUNTRY SELECTOR (tab bar matches homepage nav style) ─── */
+.country-selector {
+  position: sticky;
+  top: 56px;
+  z-index: 100;
+  background: rgba(11,12,14,0.96);
+  border-bottom: 1px solid var(--border);
+  backdrop-filter: blur(12px);
+}
+.selector-inner {
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 0 32px;
+  display: flex;
+  align-items: stretch;
+  gap: 0;
+}
+.country-btn {
+  padding: 0 28px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  transition: all 0.18s;
+  user-select: none;
+  background: none;
+  border-top: none;
+  border-left: none;
+  border-right: none;
+}
+.country-btn:hover .cb-name { color: var(--text-primary); }
+.country-btn.active .cb-name { color: var(--text-primary); }
+.country-btn.active { border-bottom-color: var(--red); }
+.cb-name {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+  transition: color 0.15s;
+}
+.cb-tag {
+  font-size: 9px;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  padding: 2px 6px;
+  border: 1px solid var(--border);
+  background: var(--bg-card);
+}
+.country-btn.active .cb-tag {
+  border-color: var(--red-border);
+  color: var(--red);
+  background: var(--red-dim);
+}
+
+/* ─── COUNTRY PAGES ─── */
+.country-page { display: none; }
+.country-page.active { display: block; }
+
+/* ─── LAYOUT WRAPPER ─── */
+.content-wrap {
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 0 32px 96px;
+}
+
+/* ─── COUNTRY TITLE BLOCK ─── */
+.country-head {
+  padding: 52px 0 40px;
+  border-bottom: 1px solid var(--border);
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 40px;
+  align-items: end;
+}
+.ch-eyebrow {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--red);
+  margin-bottom: 14px;
+}
+.ch-title {
+  font-size: clamp(22px, 3.2vw, 38px);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.12;
+  color: var(--text-primary);
+  margin-bottom: 14px;
+}
+.ch-sub {
+  font-size: 14px;
+  color: var(--text-secondary);
+  max-width: 580px;
+  line-height: 1.75;
+}
+.ch-meta {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  min-width: 220px;
+}
+.meta-cell {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  padding: 10px 14px;
+}
+.meta-cell-label {
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 4px;
+}
+.meta-cell-val {
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--amber);
+  font-weight: 500;
+}
+
+/* ─── ALERT BANNER ─── */
+.alert-banner {
+  margin: 28px 0 0;
+  padding: 14px 18px;
+  border-left: 3px solid var(--red);
+  background: var(--red-dim);
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+}
+.alert-banner.amber {
+  border-left-color: var(--amber);
+  background: var(--amber-dim);
+}
+.alert-banner.green {
+  border-left-color: #2a8c52;
+  background: var(--green-dim);
+}
+.alert-tag {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--red);
+  white-space: nowrap;
+  padding-top: 1px;
+}
+.alert-banner.amber .alert-tag { color: var(--amber); }
+.alert-banner.green .alert-tag { color: #2a8c52; }
+.alert-text {
+  font-size: 13px;
+  color: var(--text-secondary);
+  line-height: 1.65;
+}
+
+/* ─── SECTION ─── */
+.intel-section { margin-top: 56px; }
+.section-head {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 28px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--border);
+}
+.sec-num {
+  font-family: var(--mono);
+  font-size: 10px;
+  color: var(--red);
+  opacity: 0.8;
+  min-width: 28px;
+}
+.sec-title {
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--text-primary);
+}
+.sec-badge {
+  margin-left: auto;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  border: 1px solid var(--border);
+  padding: 3px 8px;
+}
+
+/* ─── THREAT CARDS (matches homepage threat grid) ─── */
+.card-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.card-grid.three { grid-template-columns: repeat(3, 1fr); }
+
+.threat-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  padding: 22px 24px;
+  position: relative;
+  overflow: hidden;
+  transition: border-color 0.18s, background 0.18s;
+}
+.threat-card:hover {
+  border-color: var(--border-mid);
+  background: var(--bg-card-hover);
+}
+.threat-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 2px;
+  background: var(--border-active);
+}
+.threat-card.red::before  { background: var(--red); }
+.threat-card.amber::before{ background: var(--amber); }
+.threat-card.green::before{ background: #2a8c52; }
+
+.card-actor-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+.card-actor {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+.card-status-pill {
+  font-size: 8.5px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 3px 8px;
+  border: 1px solid;
+}
+.pill-red   { color: var(--red);   border-color: var(--red-border);   background: var(--red-dim); }
+.pill-amber { color: var(--amber); border-color: var(--amber-border); background: var(--amber-dim); }
+.pill-grey  { color: var(--text-muted); border-color: var(--border); background: transparent; }
+
+.card-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-primary);
+  line-height: 1.3;
+  margin-bottom: 8px;
+  letter-spacing: -0.01em;
+}
+.card-body {
+  font-size: 12.5px;
+  color: var(--text-secondary);
+  line-height: 1.68;
+}
+.card-stat-row {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
+.card-stat-num {
+  font-family: var(--mono);
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--text-primary);
+  letter-spacing: -0.02em;
+}
+.card-stat-label {
+  font-size: 11px;
+  color: var(--text-muted);
+  line-height: 1.3;
+}
+.tag-row {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-top: 14px;
+}
+.domain-tag {
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 3px 8px;
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  background: var(--bg);
+}
+
+/* ─── TIMELINE (matches homepage's structured lists) ─── */
+.timeline { margin-top: 4px; }
+.tl-item {
+  display: flex;
+  gap: 24px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--border);
+}
+.tl-item:last-child { border-bottom: none; }
+.tl-date {
+  font-family: var(--mono);
+  font-size: 10.5px;
+  color: var(--red);
+  min-width: 56px;
+  padding-top: 2px;
+  font-weight: 500;
+  opacity: 0.9;
+}
+.tl-body {
+  font-size: 13px;
+  color: var(--text-secondary);
+  line-height: 1.65;
+}
+.tl-body strong { color: var(--text-primary); font-weight: 600; }
+
+/* ─── PROSE ─── */
+.prose {
+  font-size: 13.5px;
+  color: var(--text-secondary);
+  line-height: 1.8;
+  max-width: 800px;
+}
+.prose p + p { margin-top: 14px; }
+.prose strong { color: var(--text-primary); font-weight: 600; }
+
+/* ─── PULL QUOTE (matches homepage blockquote) ─── */
+.pull-quote {
+  margin: 32px 0;
+  padding: 20px 24px;
+  border-left: 3px solid var(--border-active);
+  background: var(--bg-card);
+}
+.pull-quote p {
+  font-size: 14px;
+  font-style: italic;
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+/* ─── RECOMMENDATIONS (matches homepage domain cards) ─── */
+.rec-list { list-style: none; }
+.rec-item {
+  display: flex;
+  gap: 20px;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--border);
+}
+.rec-item:last-child { border-bottom: none; }
+.rec-num {
+  font-family: var(--mono);
+  font-size: 10px;
+  color: var(--red);
+  min-width: 32px;
+  padding-top: 3px;
+  opacity: 0.8;
+}
+.rec-body { flex: 1; }
+.rec-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-primary);
+  letter-spacing: -0.01em;
+  margin-bottom: 6px;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  line-height: 1.35;
+}
+.rec-detail {
+  font-size: 13px;
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+.rtag {
+  font-size: 8.5px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 2px 7px;
+  border: 1px solid;
+  flex-shrink: 0;
+}
+.rtag-security  { color: var(--red);   border-color: var(--red-border);   background: var(--red-dim); }
+.rtag-economic  { color: var(--amber); border-color: var(--amber-border); background: var(--amber-dim); }
+.rtag-diplo     { color: #5b9fd6; border-color: rgba(91,159,214,0.3); background: rgba(91,159,214,0.08); }
+.rtag-tech      { color: #4abf7e; border-color: rgba(74,191,126,0.3); background: rgba(74,191,126,0.08); }
+.rtag-minerals  { color: #d49060; border-color: rgba(212,144,96,0.3); background: rgba(212,144,96,0.08); }
+
+/* ─── REI ASSESSMENT BOX ─── */
+.assessment {
+  margin-top: 48px;
+  padding: 28px 32px;
+  border: 1px solid var(--border-mid);
+  background: var(--bg-card);
+  position: relative;
+}
+.assessment::before {
+  content: 'REI ASSESSMENT';
+  position: absolute;
+  top: -9px; left: 24px;
+  background: var(--bg-card);
+  padding: 0 8px;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  color: var(--red);
+}
+.assessment p {
+  font-size: 14px;
+  font-style: italic;
+  color: var(--text-secondary);
+  line-height: 1.85;
+  max-width: 820px;
+}
+
+/* ─── DIVIDER ─── */
+hr.divider {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 48px 0 0;
+}
+
+/* ─── FOOTER ─── */
+.site-footer {
+  border-top: 1px solid var(--border);
+  padding: 32px;
+  max-width: 1160px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.footer-brand { font-size: 11px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-muted); }
+.footer-meta  { font-size: 10px; color: var(--text-muted); letter-spacing: 0.06em; }
+
+/* ─── RESPONSIVE ─── */
+@media (max-width: 800px) {
+  .nav-links, .nav-right { display: none; }
+  .country-head { grid-template-columns: 1fr; }
+  .ch-meta { grid-template-columns: repeat(2,1fr); }
+  .card-grid { grid-template-columns: 1fr; }
+  .card-grid.three { grid-template-columns: 1fr; }
+  .content-wrap, .page-hero, .nav-inner { padding-left: 20px; padding-right: 20px; }
+  .selector-inner { padding: 0 20px; overflow-x: auto; }
+  .hero-stats { gap: 24px; }
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="site-nav">
+  <div class="nav-inner">
+    <a href="https://rareearthinstitute.github.io/homepage/rareearthinstitute_homepage_v3.html" class="nav-brand">
+      <div class="nav-brand-mark"><span>REI</span></div>
+      <span class="nav-brand-name">Rare Earth Institute</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#">Research</a></li>
+      <li><a href="#">Threats</a></li>
+      <li><a href="#">Technology</a></li>
+      <li><a href="#">Tools</a></li>
+      <li><a href="#" class="active">Country Intel</a></li>
+      <li><a href="#">About</a></li>
+    </ul>
+    <div class="nav-right">Washington, D.C. · June 2026</div>
+  </div>
+</nav>
+
+<!-- TICKER -->
+<div class="ticker-wrap">
+  <div class="ticker-track" id="ticker">
+    <span class="ticker-item"><span>·</span>PRC BRI Expansion in Latin America</span>
+    <span class="ticker-item"><span>·</span>Bolivia Lithium Crisis · Day 36</span>
+    <span class="ticker-item"><span>·</span>Guatemala Taiwan Alliance Under Pressure</span>
+    <span class="ticker-item"><span>·</span>PowerChina Controls Coca Codo Sinclair</span>
+    <span class="ticker-item"><span>·</span>Sinaloa &amp; CJNG · Ecuador Port War</span>
+    <span class="ticker-item"><span>·</span>Tren de Aragua · FTO Designated</span>
+    <span class="ticker-item"><span>·</span>MS-13 Displacement · Guatemala</span>
+    <span class="ticker-item"><span>·</span>DEA Re-Engagement · Bolivia</span>
+    <span class="ticker-item"><span>·</span>Albanian Mafia · Ecuador Export Pipeline</span>
+    <span class="ticker-item"><span>·</span>Chiapas–Guatemala Cartel · CJNG Proxy</span>
+    <span class="ticker-item"><span>·</span>Donroe Doctrine · SOUTHCOM AOR</span>
+    <span class="ticker-item"><span>·</span>Los Choneros · 12,000 Members · Sinaloa</span>
+    <span class="ticker-item"><span>·</span>Critical Minerals EO · January 2026</span>
+    <span class="ticker-item"><span>·</span>Huawei 5G Penetration · Central America</span>
+    <span class="ticker-item"><span>·</span>PRC BRI Expansion in Latin America</span>
+    <span class="ticker-item"><span>·</span>Bolivia Lithium Crisis · Day 36</span>
+    <span class="ticker-item"><span>·</span>Guatemala Taiwan Alliance Under Pressure</span>
+    <span class="ticker-item"><span>·</span>PowerChina Controls Coca Codo Sinclair</span>
+    <span class="ticker-item"><span>·</span>Sinaloa &amp; CJNG · Ecuador Port War</span>
+    <span class="ticker-item"><span>·</span>Tren de Aragua · FTO Designated</span>
+    <span class="ticker-item"><span>·</span>MS-13 Displacement · Guatemala</span>
+    <span class="ticker-item"><span>·</span>DEA Re-Engagement · Bolivia</span>
+    <span class="ticker-item"><span>·</span>Albanian Mafia · Ecuador Export Pipeline</span>
+    <span class="ticker-item"><span>·</span>Chiapas–Guatemala Cartel · CJNG Proxy</span>
+    <span class="ticker-item"><span>·</span>Donroe Doctrine · SOUTHCOM AOR</span>
+    <span class="ticker-item"><span>·</span>Los Choneros · 12,000 Members · Sinaloa</span>
+    <span class="ticker-item"><span>·</span>Critical Minerals EO · January 2026</span>
+    <span class="ticker-item"><span>·</span>Huawei 5G Penetration · Central America</span>
+  </div>
+</div>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="hero-eyebrow">PRC Influence Assessment · SOUTHCOM AOR</div>
+  <h1>China's Advance in the Andes<br><em>and Central America</em></h1>
+  <p class="hero-sub">Ecuador, Bolivia, and Guatemala represent three distinct vectors of Chinese strategic penetration in the Western Hemisphere — infrastructure leverage, critical minerals control, and diplomatic isolation of Taiwan. Each is simultaneously a theater of FTO-designated TCO operations. The PRC and the cartels exploit the same institutional weaknesses, the same port infrastructure, and the same governance vacuums. The threats are not parallel — they are convergent.</p>
+  <div class="hero-stats">
+    <div class="stat-item">
+      <div class="stat-num">3<span class="unit">×</span></div>
+      <div class="stat-label">PRC BRI engagement growth<br>in Ecuador (2025)</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">546<span class="unit">%</span></div>
+      <div class="stat-label">Ecuador homicide rate increase<br>over the last decade</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">#1</div>
+      <div class="stat-label">Bolivia's lithium reserve<br>rank globally</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">8</div>
+      <div class="stat-label">FTO-designated groups<br>operating across these 3 countries</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">5</div>
+      <div class="stat-label">Central American Taiwan allies<br>flipped to PRC since 2007</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">2028</div>
+      <div class="stat-label">Guatemala election ·<br>PRC's target flip window</div>
+    </div>
+  </div>
+</section>
+
+<!-- COUNTRY SELECTOR -->
+<div class="country-selector">
+  <div class="selector-inner">
+    <button class="country-btn active" onclick="switchCountry('ecuador')">
+      <span class="cb-name">Ecuador</span>
+      <span class="cb-tag">BRI · Energy</span>
+    </button>
+    <button class="country-btn" onclick="switchCountry('bolivia')">
+      <span class="cb-name">Bolivia</span>
+      <span class="cb-tag">Lithium · Minerals</span>
+    </button>
+    <button class="country-btn" onclick="switchCountry('guatemala')">
+      <span class="cb-name">Guatemala</span>
+      <span class="cb-tag">Taiwan · Digital</span>
+    </button>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     ECUADOR
+══════════════════════════════════════════ -->
+<div id="page-ecuador" class="country-page active">
+<div class="content-wrap">
+
+  <div class="country-head">
+    <div>
+      <div class="ch-eyebrow">REI / SOUTHCOM / ECU — Page 1 of 3</div>
+      <h2 class="ch-title">Ecuador<br>Infrastructure Leverage &amp; the BRI Foothold</h2>
+      <p class="ch-sub">From a $3.2B debt-financed hydroelectric gambit to a 2025 BRI accession and a binding free trade agreement, China has embedded itself in Ecuador's energy grid, Pacific port access, and fiscal architecture. The leverage is structural — and growing.</p>
+    </div>
+    <div class="ch-meta">
+      <div class="meta-cell"><div class="meta-cell-label">BRI Status</div><div class="meta-cell-val">MEMBER</div></div>
+      <div class="meta-cell"><div class="meta-cell-label">FTA</div><div class="meta-cell-val">IN FORCE</div></div>
+      <div class="meta-cell"><div class="meta-cell-label">Rubio Tier</div><div class="meta-cell-val">COOPERATIVE</div></div>
+      <div class="meta-cell"><div class="meta-cell-label">Threat Level</div><div class="meta-cell-val">ELEVATED</div></div>
+    </div>
+  </div>
+
+  <div class="alert-banner">
+    <div class="alert-tag">Critical</div>
+    <div class="alert-text">China now holds operational control of Ecuador's largest power asset. PowerChina assumed management of Coca Codo Sinclair in 2025 — a dam generating 20–30% of Ecuador's daily electricity, built defectively by Sinohydro, financed at 7% by China's Ex-Im Bank. The riverbed erosion front is 3.6 km from the dam. U.S. Army Corps of Engineers is engaged. Sinohydro is not.</div>
+  </div>
+
+  <!-- SECTION 01 -->
+  <div class="intel-section">
+    <div class="section-head">
+      <span class="sec-num">01</span>
+      <h3 class="sec-title">What China Is Doing in Ecuador</h3>
+      <span class="sec-badge">PRC · Strategic Competitor</span>
+    </div>
+    <div class="card-grid">
+
+      <div class="threat-card red">
+        <div class="card-actor-row">
+          <span class="card-actor">PowerChina · Sinohydro</span>
+          <span class="card-status-pill pill-red">Critical Threat</span>
+        </div>
+        <div class="card-title">Energy Infrastructure Operational Control</div>
+        <div class="card-body">PowerChina secured a 25-year operating contract for Coca Codo Sinclair in 2025 after settling arbitration with $400M in compensation. China now controls day-to-day operations of a dam supplying roughly a quarter of Ecuador's electricity. Built by Sinohydro under a 7% Ex-Im Bank loan over 15 years, with 7,648 documented structural cracks and progressive riverbed erosion now 3.6 km from the dam — a risk China manages, not Quito.</div>
+        <div class="card-stat-row">
+          <span class="card-stat-num">$3.2B</span>
+          <span class="card-stat-label">Total Chinese investment<br>in Coca Codo Sinclair</span>
+        </div>
+        <div class="tag-row"><span class="domain-tag">Energy</span><span class="domain-tag">Infrastructure</span><span class="domain-tag">SOUTHCOM</span></div>
+      </div>
+
+      <div class="threat-card red">
+        <div class="card-actor-row">
+          <span class="card-actor">BRI · CRBC</span>
+          <span class="card-status-pill pill-red">Active Operations</span>
+        </div>
+        <div class="card-title">Pacific Port Corridor Strategy</div>
+        <div class="card-body">Ecuador's July 2025 BRI accession explicitly targets a logistical corridor linking Ecuador's Pacific ports to Asian distribution hubs. Port Manta — previously explored under Correa for a Chinese naval facility — sits within this framing. The BRI agreement covers port infrastructure, railways, and renewable energy, with a joint bilateral funding mechanism ensuring Chinese capital drives project selection.</div>
+        <div class="tag-row"><span class="domain-tag">Maritime</span><span class="domain-tag">BRI</span><span class="domain-tag">Pacific</span></div>
+      </div>
+
+      <div class="threat-card amber">
+        <div class="card-actor-row">
+          <span class="card-actor">PRC · Trade Policy</span>
+          <span class="card-status-pill pill-amber">Structural Dependency</span>
+        </div>
+        <div class="card-title">Free Trade Agreement &amp; Oil-for-Debt Architecture</div>
+        <div class="card-body">China and Ecuador's FTA — one of five in Latin America — structurally binds Ecuador's export markets to Chinese demand. Oil has historically been the mechanism: at peak, China absorbed 80% of Ecuadorian oil production, repaid against infrastructure loans at a discount. The FTA extends this dependency across agriculture, fisheries, and manufactured goods.</div>
+        <div class="tag-row"><span class="domain-tag">Trade</span><span class="domain-tag">FTA</span><span class="domain-tag">Debt</span></div>
+      </div>
+
+      <div class="threat-card amber">
+        <div class="card-actor-row">
+          <span class="card-actor">CRBC · Security Sector</span>
+          <span class="card-status-pill pill-amber">Expanding Footprint</span>
+        </div>
+        <div class="card-title">Prison Infrastructure &amp; Security Sector Penetration</div>
+        <div class="card-body">China Road and Bridge Corporation has been engaged to build the Santa Elena Prison amid Ecuador's security crisis — a sovereign facility project that follows the Correa-era playbook: enter during fiscal stress, offer financing Western institutions won't match, embed Chinese firms in sensitive construction. Security sector infrastructure is a durable influence vector.</div>
+        <div class="tag-row"><span class="domain-tag">Security Sector</span><span class="domain-tag">Construction</span></div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- TIMELINE -->
+  <div class="intel-section">
+    <div class="section-head">
+      <span class="sec-num">01a</span>
+      <h3 class="sec-title">Key Milestones</h3>
+      <span class="sec-badge">Chronology</span>
+    </div>
+    <div class="timeline">
+      <div class="tl-item"><div class="tl-date">2008–16</div><div class="tl-body"><strong>Coca Codo Sinclair constructed</strong> under Correa. Sinohydro builds; China Ex-Im Bank finances at 7% over 15 years. Structural defects emerge during construction. Xi Jinping and Correa inaugurate in 2016.</div></div>
+      <div class="tl-item"><div class="tl-date">2018</div><div class="tl-body"><strong>7,648 cracks documented</strong> in generator hall. Ecuador pursues ICC arbitration in Santiago over construction defects. Repairs recur repeatedly without resolution.</div></div>
+      <div class="tl-item"><div class="tl-date">2024</div><div class="tl-body"><strong>14-hour daily blackouts.</strong> Noboa government faces energy crisis — dam failing to reach capacity. Fiscal pressure plus energy insecurity creates asymmetric Chinese negotiating position.</div></div>
+      <div class="tl-item"><div class="tl-date">2025</div><div class="tl-body"><strong>PowerChina secures 25-year operating contract.</strong> Arbitration settled for $400M. Ecuador retains nominal ownership; China controls operations. Erosion front now 3.6 km from dam — USACE engaged, Sinohydro not.</div></div>
+      <div class="tl-item"><div class="tl-date">Jul 2025</div><div class="tl-body"><strong>Noboa signs Ecuador into BRI</strong> in Beijing. Agreement targets Pacific port corridor, rail, and renewable energy. Ecuador ranks 4th globally in BRI engagement growth in 2025 (+3,062%).</div></div>
+    </div>
+  </div>
+
+  <!-- TCO / ADVERSARY THREATS -->
+  <div class="intel-section">
+    <div class="section-head">
+      <span class="sec-num">02</span>
+      <h3 class="sec-title">TCO &amp; Adversary Threat Environment</h3>
+      <span class="sec-badge">TCOs · Asymmetric Threat</span>
+    </div>
+
+    <div class="alert-banner" style="margin-bottom:20px;">
+      <div class="alert-tag">Active Operations</div>
+      <div class="alert-text">Ecuador's homicide rate rose from 6.7 per 100,000 in 2020 to 44.5 in 2025 — the highest in South America and a 546% increase over a decade. The country is now a primary cocaine transit corridor for Mexican cartels and European criminal networks, with 22+ armed organizations controlling territory across every major port and province. U.S. commandos have been deployed alongside Ecuadorian forces as of April 2026.</div>
+    </div>
+
+    <div class="card-grid">
+      <div class="threat-card red">
+        <div class="card-actor-row">
+          <span class="card-actor">Sinaloa Cartel · CJNG</span>
+          <span class="card-status-pill pill-red">FTO Designated</span>
+        </div>
+        <div class="card-title">Mexican Cartel Franchise War — Guayaquil &amp; Manta</div>
+        <div class="card-body">Ecuador sits between Colombia and Peru — the world's two largest cocaine producers — making it the primary staging and export corridor for Sinaloa and CJNG. Los Choneros (12,000 members, 10+ provinces) operates as a Sinaloa franchise; Los Lobos, the Tiguerones, and Chonekillers are aligned with CJNG. The two factions are in active open war for control of Guayaquil's port and the Manta export corridor — the same ports China's BRI targets for infrastructure investment. Control of port infrastructure is contested simultaneously by Chinese state capital and Mexican cartel violence.</div>
+        <div class="card-stat-row">
+          <span class="card-stat-num">22+</span>
+          <span class="card-stat-label">Armed criminal organizations operating in Ecuador</span>
+        </div>
+        <div class="tag-row"><span class="domain-tag">Sinaloa</span><span class="domain-tag">CJNG</span><span class="domain-tag">Port Security</span></div>
+      </div>
+
+      <div class="threat-card red">
+        <div class="card-actor-row">
+          <span class="card-actor">Albanian Mafia · &#x2019;Ndrangheta</span>
+          <span class="card-status-pill pill-red">Active Operations</span>
+        </div>
+        <div class="card-title">European Criminal Networks — European Export Pipeline</div>
+        <div class="card-body">The Albanian mafia (Los Albaneses) and Italian 'Ndrangheta have embedded themselves in Ecuador's cocaine export pipeline targeting European markets. Albania-linked criminal networks have their own local franchise — the Alligators — providing a direct supply relationship independent of Mexican cartel intermediaries. This creates a multi-polar criminal architecture in Ecuador's ports that complicates interdiction and generates sustained institutional corruption across the judiciary, ports authority, and customs.</div>
+        <div class="tag-row"><span class="domain-tag">Albanian Mafia</span><span class="domain-tag">'Ndrangheta</span><span class="domain-tag">Europe Route</span></div>
+      </div>
+
+      <div class="threat-card amber">
+        <div class="card-actor-row">
+          <span class="card-actor">Tren de Aragua · Venezuela</span>
+          <span class="card-status-pill pill-amber">FTO Designated · Expanding</span>
+        </div>
+        <div class="card-title">Tren de Aragua — Venezuelan Migrant Crime Network</div>
+        <div class="card-body">TdA has confirmed cells in Ecuador, using Venezuelan migration flows as cover for expansion into human trafficking, extortion, and drug transit. The gang exploits alliances with Los Lobos (CJNG-aligned) as of November 2023, deepening the integration of Venezuelan state-linked criminal networks with domestic Ecuadorian TCOs. TdA's designation as a Foreign Terrorist Organization in February 2025 and its alleged coordination with Maduro's Cartel of the Suns directly links Ecuador's TCO environment to Venezuelan state adversary activity.</div>
+        <div class="tag-row"><span class="domain-tag">Tren de Aragua</span><span class="domain-tag">Venezuela</span><span class="domain-tag">Human Trafficking</span></div>
+      </div>
+
+      <div class="threat-card amber">
+        <div class="card-actor-row">
+          <span class="card-actor">Colombian ELN · FARC Dissidents</span>
+          <span class="card-status-pill pill-amber">Border Operations</span>
+        </div>
+        <div class="card-title">Colombian Insurgent Networks — Northern Border</div>
+        <div class="card-body">ELN and FARC dissident groups operate in Ecuador's northern border provinces (Esmeraldas, Sucumbíos), controlling upstream cocaine flows from Colombia before handoff to Mexican cartel intermediaries. Illegal mining extortion networks have emerged across Ecuador linked to Colombian criminal structures — creating a parallel revenue stream to drug trafficking that exploits Chinese-financed mining investments and generates violence against legally operating extraction projects.</div>
+        <div class="tag-row"><span class="domain-tag">ELN</span><span class="domain-tag">FARC</span><span class="domain-tag">Illegal Mining</span></div>
+      </div>
+    </div>
+
+    <div class="pull-quote">
+      <p>"Ecuador serves as a gateway for approximately 70% of the cocaine from neighboring Colombia and Peru. The fight for control has led to an explosion of violence around the port cities of Guayaquil and Manta — the same ports China's BRI corridor targets for infrastructure investment."</p>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <!-- RECOMMENDATIONS -->
+  <div class="intel-section">
+    <div class="section-head">
+      <span class="sec-num">03</span>
+      <h3 class="sec-title">U.S. Counter-Strategy</h3>
+      <span class="sec-badge">REI Recommendations</span>
+    </div>
+    <ul class="rec-list">
+      <li class="rec-item">
+        <div class="rec-num">R–01</div>
+        <div class="rec-body">
+          <div class="rec-title">Leverage the Dam — Deepen USACE Partnership <span class="rtag rtag-security">Security</span><span class="rtag rtag-tech">Engineering</span></div>
+          <div class="rec-detail">The Coca Codo erosion crisis is an opening, not just a liability. USACE is already engaged on stabilization. The U.S. should fund that partnership — offering joint technical management and building Ecuadorian state capacity to challenge PowerChina's operating terms. A dam Ecuador cannot maintain without Chinese contractors is a structural dependency; a dam Ecuador can operate independently is a sovereignty asset.</div>
+        </div>
+      </li>
+      <li class="rec-item">
+        <div class="rec-num">R–02</div>
+        <div class="rec-body">
+          <div class="rec-title">Counter the BRI Corridor at Manta <span class="rtag rtag-security">Security</span><span class="rtag rtag-economic">Economic</span></div>
+          <div class="rec-detail">The BRI agreement's Pacific logistics corridor targets the same maritime chokepoint Washington cares about. DFC, EXIM Bank, and MCC should develop a competitive port modernization offer for Manta with transparent terms, joint U.S.–Ecuadorian equity, and security provisions that preclude Chinese naval access language. The Noboa government is demonstrably cooperative. The window is open.</div>
+        </div>
+      </li>
+      <li class="rec-item">
+        <div class="rec-num">R–03</div>
+        <div class="rec-body">
+          <div class="rec-title">Anchor Energy Diversification Through U.S. Finance <span class="rtag rtag-economic">Economic</span><span class="rtag rtag-tech">Tech</span></div>
+          <div class="rec-detail">Ecuador's recurring energy crises reflect dependence on single-source hydro — the proximate cause of its vulnerability to Chinese terms. U.S.-structured solar, distributed grid, and LNG terminal financing through DFC with conditions capping Chinese contractor participation would directly reduce Beijing's operating leverage over the Coca Codo asset.</div>
+        </div>
+      </li>
+      <li class="rec-item">
+        <div class="rec-num">R–04</div>
+        <div class="rec-body">
+          <div class="rec-title">Activate Security Cooperation on Noboa's Priority: Crime <span class="rtag rtag-security">Security</span><span class="rtag rtag-diplo">Diplomatic</span></div>
+          <div class="rec-detail">China has responded to Ecuador's narco-insurgency with prison construction financing — an influence vector inside sovereign security infrastructure. The U.S. should counter with INL programming, FMF military equipment, and DOJ/DEA embedded advising that keeps China out of the corrections and law enforcement architecture. Ecuador's security crisis is Beijing's entry point; U.S. security cooperation is the structural counter.</div>
+        </div>
+      </li>
+      <li class="rec-item">
+        <div class="rec-num">R–05</div>
+        <div class="rec-body">
+          <div class="rec-title">Restructure Ecuador's China Debt Through IFI Diplomacy <span class="rtag rtag-economic">Economic</span><span class="rtag rtag-diplo">Diplomatic</span></div>
+          <div class="rec-detail">Ecuador's oil-for-debt arrangements represent a fiscal sovereignty problem addressable through U.S. influence at the IMF, IDB, and World Bank. The U.S. should structure refinancing packages that retire Chinese bilateral debt with transparency conditionality disqualifying future predatory PRC state-bank financing. The goal is breaking the fiscal dependency that drives Ecuador toward Beijing during crises.</div>
+        </div>
+      </li>
+    </ul>
+  </div>
+
+  <div class="assessment">
+    <p>Ecuador presents a textbook case of Chinese infrastructure leverage: a defective, fiscally compromising megaproject that generated enough dependency to survive its own failure. The BRI accession and FTA were the logical end state of a two-decade entrenchment that began under Correa. The Noboa government is cooperative and has genuine grievances with China's project quality — but fiscal stress and energy insecurity will continue driving it toward whoever offers financing first. The U.S. must compete on terms, not rhetoric, and the Coca Codo engineering crisis is the rare case where Washington is already in the room.</p>
+  </div>
+
+</div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     BOLIVIA
+══════════════════════════════════════════ -->
+<div id="page-bolivia" class="country-page">
+<div class="content-wrap">
+
+  <div class="country-head">
+    <div>
+      <div class="ch-eyebrow">REI / SOUTHCOM / BOL — Page 2 of 3</div>
+      <h2 class="ch-title">Bolivia<br>The Lithium Triangle &amp; the Critical Minerals War</h2>
+      <p class="ch-sub">Bolivia holds an estimated 21 million metric tons of lithium — the largest single deposit on earth. For more than a decade, China has maneuvered to lock up processing rights. Political instability, collapsed Chinese agreements, and a June 2026 civil crisis have thrown the field open. The window to compete is now.</p>
+    </div>
+    <div class="ch-meta">
+      <div class="meta-cell"><div class="meta-cell-label">BRI Status</div><div class="meta-cell-val">MEMBER</div></div>
+      <div class="meta-cell"><div class="meta-cell-label">Lithium Reserve</div><div class="meta-cell-val">#1 WORLD</div></div>
+      <div class="meta-cell"><div class="meta-cell-label">Rubio Tier</div><div class="meta-cell-val">CONTESTED</div></div>
+      <div class="meta-cell"><div class="meta-cell-label">Threat Level</div><div class="meta-cell-val">HIGH / FLUID</div></div>
+    </div>
+  </div>
+
+  <div class="alert-banner amber">
+    <div class="alert-tag">Breaking</div>
+    <div class="alert-text">As of June 5, 2026, Bolivia is in its 36th day of nationwide protests. President Paz has introduced a state of exception bill to deploy military. Chinese and Russian DLE lithium agreements — worth ~$2B — were halted by court order in July 2025. The field is open for the first time since Morales signed Bolivia's first Chinese mining agreements in 2006. Morales is publicly framing U.S. engagement as empire vs. homeland.</div>
+  </div>
+
+  <div class="intel-section">
+    <div class="section-head">
+      <span class="sec-num">01</span>
+      <h3 class="sec-title">What China Is Doing in Bolivia</h3>
+      <span class="sec-badge">PRC · Critical Minerals</span>
+    </div>
+    <div class="card-grid three">
+
+      <div class="threat-card red">
+        <div class="card-actor-row">
+          <span class="card-actor">Citic Guoan · CATL · CBC</span>
+          <span class="card-status-pill pill-red">Halted · Court Order</span>
+        </div>
+        <div class="card-title">DLE Processing Agreements</div>
+        <div class="card-body">China's CBC consortium — anchored by Citic Guoan — signed agreements in 2023–24 to build direct lithium extraction plants at Pasto Grande and Uyuni Norte, pledging $857M. CATL separately engaged. Both collapsed in congressional turmoil by July 2025. China's intent: vertical integration from mine to battery, potentially including EV assembly in Bolivia.</div>
+        <div class="card-stat-row">
+          <span class="card-stat-num">$1.5B+</span>
+          <span class="card-stat-label">Combined Chinese DLE agreement value (collapsed 2025)</span>
+        </div>
+        <div class="tag-row"><span class="domain-tag">Lithium</span><span class="domain-tag">DLE</span><span class="domain-tag">Critical Minerals</span></div>
+      </div>
+
+      <div class="threat-card red">
+        <div class="card-actor-row">
+          <span class="card-actor">PRC · Supply Chain</span>
+          <span class="card-status-pill pill-red">Strategic Threat</span>
+        </div>
+        <div class="card-title">Upstream Supply Chain Lock-In</div>
+        <div class="card-body">China already controls 40–90% of global processing capacity for lithium, cobalt, and copper — despite producing only ~10% of raw supply. Bolivian lithium channeled through Chinese processing would reinforce PRC midstream dominance. The strategic goal: ensure Bolivian lithium reaches global markets as a Chinese-processed product, regardless of who mines it.</div>
+        <div class="tag-row"><span class="domain-tag">Processing</span><span class="domain-tag">Supply Chain</span><span class="domain-tag">Defense Industrial</span></div>
+      </div>
+
+      <div class="threat-card amber">
+        <div class="card-actor-row">
+          <span class="card-actor">Morales Network · MAS</span>
+          <span class="card-status-pill pill-amber">Active Influence</span>
+        </div>
+        <div class="card-title">Political Influence Through MAS Network</div>
+        <div class="card-body">Evo Morales — architect of Bolivia's original Chinese mining partnerships — remains politically active. His framing of the Paz government as a U.S. client, and accusation that Bolivia's new defense minister traveled to Washington pre-appointment, reflects a durable political playbook: resource nationalism as anti-imperialism, Chinese deals as sovereignty. This framing has genuine purchase in civil society.</div>
+        <div class="tag-row"><span class="domain-tag">Political</span><span class="domain-tag">Influence Ops</span></div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="intel-section">
+    <div class="section-head">
+      <span class="sec-num">01a</span>
+      <h3 class="sec-title">The Lithium Stakes</h3>
+      <span class="sec-badge">Strategic Minerals Context</span>
+    </div>
+    <div class="prose">
+      <p>Bolivia's Salar de Uyuni is not merely a resource deposit — it is a deterrence variable. <strong>The lithium triangle (Bolivia, Chile, Argentina) holds approximately 60% of the world's known lithium reserves.</strong> China already controls Tianqi Lithium's stake in Chile's SQM, the world's largest lithium producer. A Chinese DLE foothold in Bolivia would give Beijing commanding control of the triangle's processing — and, through it, the battery supply chain for every allied guided munitions system, every autonomous platform, and every electric military vehicle the United States and its partners intend to field through the 2030s.</p>
+      <p>Bolivia holds the world's largest lithium reserves but accounts for less than 1% of global lithium carbonate exports — a function of governance structures, not geology. The window opened by the collapse of Chinese agreements and the August 2025 political transition is an anomaly in a decade-long trend of PRC entrenchment. <strong>REI assesses this window as 12–18 months</strong> before Chinese agreements are renegotiated under a new government or the current one stabilizes.</p>
+    </div>
+
+    <div class="pull-quote">
+      <p>"China does not merely mine critical minerals. It controls their life cycle — from extraction through the magnets that are essential for wind turbines, missile guidance systems, and electric motors."</p>
+    </div>
+  </div>
+
+  <div class="intel-section">
+    <div class="section-head">
+      <span class="sec-num">01b</span>
+      <h3 class="sec-title">Key Milestones</h3>
+      <span class="sec-badge">Chronology</span>
+    </div>
+    <div class="timeline">
+      <div class="tl-item"><div class="tl-date">2006</div><div class="tl-body"><strong>Morales nationalizes hydrocarbons</strong> and opens Bolivia's resource sectors to Chinese and Russian capital. Western multinationals that rejected nationalized ownership terms are displaced.</div></div>
+      <div class="tl-item"><div class="tl-date">2023–24</div><div class="tl-body"><strong>CBC/Citic Guoan ($857M) and CATL agreements signed</strong> for DLE plants at two Salar de Uyuni sites. Uranium One (Russia) secures a $600M exploration agreement. Total: ~$2B in Chinese/Russian lithium access commitments.</div></div>
+      <div class="tl-item"><div class="tl-date">Jul 2025</div><div class="tl-body"><strong>Chinese and Russian DLE agreements collapse</strong> in congressional turmoil. Court order halts both. August 2025 elections end two decades of MAS rule; new government signals openness to Western and diversified Asian investment.</div></div>
+      <div class="tl-item"><div class="tl-date">Jan 2026</div><div class="tl-body"><strong>Trump EO on critical minerals</strong> signed, emphasizing international partnerships to reduce Chinese supply chain dominance. Bolivia not yet specifically targeted under the order.</div></div>
+      <div class="tl-item"><div class="tl-date">Jun 2026</div><div class="tl-body"><strong>36 days of nationwide protests.</strong> Paz government introduces state of exception bill. Chinese/Russian agreements remain halted. 2026 presidential campaign features lithium governance as a central issue. Morales frames U.S. engagement as imperialism.</div></div>
+    </div>
+  </div>
+
+  <!-- TCO / ADVERSARY THREATS -->
+  <div class="intel-section">
+    <div class="section-head">
+      <span class="sec-num">02</span>
+      <h3 class="sec-title">TCO &amp; Adversary Threat Environment</h3>
+      <span class="sec-badge">TCOs · Asymmetric Threat</span>
+    </div>
+
+    <div class="alert-banner amber" style="margin-bottom:20px;">
+      <div class="alert-tag">Convergence Risk</div>
+      <div class="alert-text">Bolivia is the third-largest cocaine producer globally and a critical node in TCO supply chains linking Colombian production to Mexican cartel distribution. The same political instability that collapsed Chinese lithium agreements has weakened institutional capacity to counter Sinaloa, CJNG, and European criminal networks operating in-country. The DEA — expelled under Morales in 2008 — is now in active re-engagement negotiations under the Paz government.</div>
+    </div>
+
+    <div class="card-grid three">
+      <div class="threat-card red">
+        <div class="card-actor-row">
+          <span class="card-actor">Sinaloa · CJNG</span>
+          <span class="card-status-pill pill-red">FTO Designated</span>
+        </div>
+        <div class="card-title">Mexican Cartel Cocaine Coordination</div>
+        <div class="card-body">Sinaloa and CJNG coordinate multi-ton cocaine shipments out of Bolivia, operating through domestic intermediaries in the Santa Cruz and Beni departments — Bolivia's agricultural lowlands that double as coca processing and staging zones. Bolivia's Defense Minister Justiniano has publicly acknowledged international cartels operating in-country and stated that Bolivia "cannot tackle drug trafficking with local forces alone." DEA re-engagement is pending a political commitment from the Paz government.</div>
+        <div class="tag-row"><span class="domain-tag">Sinaloa</span><span class="domain-tag">CJNG</span><span class="domain-tag">Cocaine</span></div>
+      </div>
+
+      <div class="threat-card red">
+        <div class="card-actor-row">
+          <span class="card-actor">Albanian · Italian · Russian Mafias</span>
+          <span class="card-status-pill pill-red">Active Operations</span>
+        </div>
+        <div class="card-title">European &amp; Russian Criminal Networks</div>
+        <div class="card-body">Albanian, Italian, and Russian criminal networks have forged alliances to optimize Bolivia's cocaine logistics for the European market — deepening Bolivia's role in transnational organized crime beyond traditional Western Hemisphere routes. The same Russian criminal infrastructure (Uranium One) that entered Bolivia through the lithium DLE agreements has overlapping relationships with these networks, creating a convergence point between strategic resource extraction and organized crime that the U.S. has not yet adequately mapped.</div>
+        <div class="tag-row"><span class="domain-tag">Albanian Mafia</span><span class="domain-tag">Russian Networks</span><span class="domain-tag">Europe Route</span></div>
+      </div>
+
+      <div class="threat-card amber">
+        <div class="card-actor-row">
+          <span class="card-actor">Tren de Aragua · Venezuela</span>
+          <span class="card-status-pill pill-amber">FTO · Confirmed Cells</span>
+        </div>
+        <div class="card-title">Tren de Aragua — Human Trafficking &amp; Extortion</div>
+        <div class="card-body">DHS has confirmed TdA cells in Bolivia operating human trafficking, extortion, and drug transit networks following Venezuelan migration flows. In March 2026, Bolivia arrested Uruguayan cartel leader Sebastián Marset — head of the First Uruguayan Cartel — in Santa Cruz de la Sierra, revealing Bolivia as a sanctuary for transnational criminal leadership. TdA's designation as an FTO in February 2025, combined with its alleged state linkage to Maduro, adds a hostile-state dimension to Bolivia's TCO landscape that overlaps with China's Venezuela alignment.</div>
+        <div class="tag-row"><span class="domain-tag">Tren de Aragua</span><span class="domain-tag">Venezuela</span><span class="domain-tag">Santa Cruz</span></div>
+      </div>
+    </div>
+
+    <div class="pull-quote">
+      <p>"There are international cartels that we know are operating in Bolivia, and we cannot tackle drug trafficking with local forces alone. We must integrate and we need cooperation." — Bolivia Defense Minister Ernesto Justiniano, January 2026</p>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <div class="intel-section">
+    <div class="section-head">
+      <span class="sec-num">03</span>
+      <h3 class="sec-title">U.S. Counter-Strategy</h3>
+      <span class="sec-badge">REI Recommendations</span>
+    </div>
+    <ul class="rec-list">
+      <li class="rec-item">
+        <div class="rec-num">R–01</div>
+        <div class="rec-body">
+          <div class="rec-title">Enter the Field Now — Before Chinese Agreements Return <span class="rtag rtag-minerals">Minerals</span><span class="rtag rtag-diplo">Diplomatic</span></div>
+          <div class="rec-detail">The current window — collapsed Chinese agreements, receptive post-MAS government, political capital constraints on Paz — will close. A senior State Department economic envoy to La Paz with a concrete financing offer is required immediately. The January 2026 critical minerals EO provides the policy mandate; the Bolivia situation provides the operational opening. Delay is a form of ceding ground.</div>
+        </div>
+      </li>
+      <li class="rec-item">
+        <div class="rec-num">R–02</div>
+        <div class="rec-body">
+          <div class="rec-title">Build a Trilateral Lithium Triangle Framework <span class="rtag rtag-minerals">Minerals</span><span class="rtag rtag-economic">Economic</span></div>
+          <div class="rec-detail">A Bolivia–Chile–Argentina trilateral framework backed by DFC, EXIM Bank, and allied participation from Australia, Japan, and South Korea would create a structure harder for China to displace than bilateral agreements. Each country has different governance pressures; a joint framework provides political cover while sharing processing investment costs. The EU's Critical Raw Materials Act and the Minerals Security Partnership are natural complements.</div>
+        </div>
+      </li>
+      <li class="rec-item">
+        <div class="rec-num">R–03</div>
+        <div class="rec-body">
+          <div class="rec-title">Invest in Bolivian State Processing Capacity <span class="rtag rtag-minerals">Minerals</span><span class="rtag rtag-tech">Tech</span></div>
+          <div class="rec-detail">Bolivia's insistence on state ownership is a negotiating parameter, not an obstacle. U.S. and allied capital can accept minority equity, royalty-based returns, or technology licensing structures that respect YLB's ownership while transferring DLE processing technology. The goal is not a U.S.-owned mine — it is a mine whose output routes to non-Chinese processing. Achievable within Bolivia's political constraints if structured accordingly.</div>
+        </div>
+      </li>
+      <li class="rec-item">
+        <div class="rec-num">R–04</div>
+        <div class="rec-body">
+          <div class="rec-title">Counter the Morales Sovereignty Narrative Directly <span class="rtag rtag-diplo">Diplomatic</span><span class="rtag rtag-security">Security</span></div>
+          <div class="rec-detail">Morales is framing U.S. engagement as a betrayal of Bolivian sovereignty — a narrative with domestic resonance that will intensify through the 2026 campaign. The U.S. Embassy La Paz should be resourced for aggressive public diplomacy: transparent disclosure of U.S. investment terms, community engagement in Potosí and Oruro, and amplification of the track record of Chinese projects (Coca Codo; Zambian copper) to counter the "China as development partner" framing.</div>
+        </div>
+      </li>
+      <li class="rec-item">
+        <div class="rec-num">R–05</div>
+        <div class="rec-body">
+          <div class="rec-title">Link Minerals Access to Security Cooperation <span class="rtag rtag-security">Security</span><span class="rtag rtag-minerals">Minerals</span></div>
+          <div class="rec-detail">Bolivia's new government is navigating civil unrest that threatens economic stability. The U.S. should integrate minerals engagement with security cooperation: INL programming, constabulary training, and judicial reform support as part of a package that normalizes U.S. presence in Bolivian security architecture — the same architecture Morales built around Chinese and Russian partnerships. A Bolivia with U.S.-embedded security advisors and U.S.-financed lithium development is a fundamentally different strategic environment than 2020.</div>
+        </div>
+      </li>
+    </ul>
+  </div>
+
+  <div class="assessment">
+    <p>Bolivia is the highest-stakes critical minerals competition in the Western Hemisphere. The Chinese agreements have collapsed — but only because Bolivia's politics are in flux, not because the PRC has abandoned its objective. CATL and Citic Guoan will return with new terms under a new government unless the U.S. and allied capital are already present. The January 2026 critical minerals EO establishes the policy mandate. The Bolivia situation in June 2026 establishes the operational opening. The question is whether the U.S. government can move fast enough to compete, or whether this window closes the way prior windows have — through inaction while Beijing waits.</p>
+  </div>
+
+</div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     GUATEMALA
+══════════════════════════════════════════ -->
+<div id="page-guatemala" class="country-page">
+<div class="content-wrap">
+
+  <div class="country-head">
+    <div>
+      <div class="ch-eyebrow">REI / SOUTHCOM / GTM — Page 3 of 3</div>
+      <h2 class="ch-title">Guatemala<br>The Taiwan Ally &amp; Beijing's Long Game</h2>
+      <p class="ch-sub">Guatemala is the most strategically important Taiwan-recognizing country on earth. It is also the target of a systematic Chinese influence campaign — legislative junkets, Huawei 5G infrastructure, commercial elite cultivation, and media penetration — designed to create a diplomatic flip constituency before the 2028 election.</p>
+    </div>
+    <div class="ch-meta">
+      <div class="meta-cell"><div class="meta-cell-label">Taiwan Status</div><div class="meta-cell-val">RECOGNIZED</div></div>
+      <div class="meta-cell"><div class="meta-cell-label">BRI Status</div><div class="meta-cell-val">NON-MEMBER</div></div>
+      <div class="meta-cell"><div class="meta-cell-label">Rubio Tier</div><div class="meta-cell-val">COOPERATIVE</div></div>
+      <div class="meta-cell"><div class="meta-cell-label">Threat Level</div><div class="meta-cell-val">HIGH / COVERT</div></div>
+    </div>
+  </div>
+
+  <div class="alert-banner">
+    <div class="alert-tag">Alert</div>
+    <div class="alert-text">China has achieved substantial elite penetration of Guatemala's political class through sponsored legislative trips across virtually all major parties. A second delegation is reportedly being planned for early 2026. The 2028 election cycle is the diplomatic flip target. Guatemala's 92-year relationship with Taiwan is under more organized threat today than at any prior point in its history.</div>
+  </div>
+
+  <div class="intel-section">
+    <div class="section-head">
+      <span class="sec-num">01</span>
+      <h3 class="sec-title">What China Is Doing in Guatemala</h3>
+      <span class="sec-badge">PRC · Covert Influence</span>
+    </div>
+    <div class="card-grid">
+
+      <div class="threat-card red">
+        <div class="card-actor-row">
+          <span class="card-actor">PRC · United Front / PARLATINO</span>
+          <span class="card-status-pill pill-red">Active Operations</span>
+        </div>
+        <div class="card-title">Legislative Elite Capture — Cross-Party</div>
+        <div class="card-body">Beijing has sponsored China visits for legislators across virtually all of Guatemala's principal parties — CABAL, Creo, VAMOS, TODOS, Semilla. A 2025 trip included senior figures from multiple parties; a second delegation is planned for 2026. The Beijing-influenced PARLATINO has separately hosted Guatemalan congresspersons. The goal: build a pro-PRC constituency that exists regardless of which party wins in 2028.</div>
+        <div class="tag-row"><span class="domain-tag">Influence Ops</span><span class="domain-tag">Legislative</span><span class="domain-tag">2028 Target</span></div>
+      </div>
+
+      <div class="threat-card red">
+        <div class="card-actor-row">
+          <span class="card-actor">Huawei · ZTE</span>
+          <span class="card-status-pill pill-red">Expanding Footprint</span>
+        </div>
+        <div class="card-title">Huawei 5G &amp; Digital Infrastructure Penetration</div>
+        <div class="card-body">Huawei has been Guatemala's primary 5G and telecommunications infrastructure pathway. Telecom infrastructure built on Huawei equipment creates long-term vendor dependency, intelligence collection risk, and commercial relationships that generate political goodwill with network operators who become constituencies for continued Chinese engagement. Guatemala has not formally excluded Huawei from its network buildout.</div>
+        <div class="tag-row"><span class="domain-tag">5G</span><span class="domain-tag">Huawei</span><span class="domain-tag">Digital</span></div>
+      </div>
+
+      <div class="threat-card amber">
+        <div class="card-actor-row">
+          <span class="card-actor">PRC · Commercial Sector</span>
+          <span class="card-status-pill pill-amber">Structural Dependency</span>
+        </div>
+        <div class="card-title">Commercial Elite Capture — Automotive &amp; Consumer</div>
+        <div class="card-body">Chinese products are deeply embedded in Guatemala's commercial economy through firms like Cofiño Stahl, Grupo de los Tres, and Grupo Q — particularly automotive and motorcycle. These importers create a business class with direct financial interest in maintaining Chinese commercial relationships, becoming soft lobbying constituencies for PRC-friendly policy independent of any government decision.</div>
+        <div class="tag-row"><span class="domain-tag">Commercial</span><span class="domain-tag">Trade</span><span class="domain-tag">Soft Influence</span></div>
+      </div>
+
+      <div class="threat-card amber">
+        <div class="card-actor-row">
+          <span class="card-actor">PRC · Media Ops</span>
+          <span class="card-status-pill pill-amber">Pre-Conditioning</span>
+        </div>
+        <div class="card-title">Media &amp; Narrative Infiltration</div>
+        <div class="card-body">Chinese agents have cultivated Guatemalan journalists and bloggers with sponsored China visits, producing Beijing-friendly public commentary. This is the same influence operation that preceded diplomatic flips in Panama (2017), El Salvador (2018), and Honduras (2023). The media landscape is being pre-conditioned for a 2027–28 diplomatic discussion where Taiwan recognition is framed as an economic handicap rather than a democratic value.</div>
+        <div class="tag-row"><span class="domain-tag">Media</span><span class="domain-tag">Narrative</span><span class="domain-tag">Pre-Flip Pattern</span></div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="intel-section">
+    <div class="section-head">
+      <span class="sec-num">01a</span>
+      <h3 class="sec-title">The Regional Flip Record — Guatemala as Final Line</h3>
+      <span class="sec-badge">Strategic Context</span>
+    </div>
+    <div class="prose">
+      <p>In 2000, every Central American country recognized Taiwan. The record since: <strong>Costa Rica (2007), Panama (2017), El Salvador (2018), Nicaragua (2021), Honduras (2023).</strong> Each flip was preceded by years of exactly the mechanisms now visible in Guatemala — legislative trips, infrastructure offers, commercial elite penetration. Nicaragua's case is instructive: after switching to the PRC, Beijing flooded the market with Chinese imports. By 2024, Nicaragua exported $51M to China while importing $1B+ — a trade relationship that hollowed out domestic industry.</p>
+      <p>Guatemala is the last Central American Taiwan ally. <strong>A Guatemalan flip would reduce Taiwan's remaining diplomatic partners from seven to six in the hemisphere.</strong> It would signal to the region that Washington cannot hold its closest partners against sustained Chinese pressure — and provide Beijing a model to accelerate in Paraguay, the only remaining South American Taiwan ally.</p>
+    </div>
+  </div>
+
+  <div class="intel-section">
+    <div class="section-head">
+      <span class="sec-num">01b</span>
+      <h3 class="sec-title">Key Milestones</h3>
+      <span class="sec-badge">Chronology</span>
+    </div>
+    <div class="timeline">
+      <div class="tl-item"><div class="tl-date">1934</div><div class="tl-body"><strong>Guatemala–Taiwan diplomatic relationship established.</strong> The longest-standing Taiwan recognition in the hemisphere — 92 years of unbroken diplomatic ties.</div></div>
+      <div class="tl-item"><div class="tl-date">2023</div><div class="tl-body"><strong>Arévalo elected.</strong> Immediately reaffirms Taiwan recognition. A left-leaning president's ideological comfort with Taiwan becomes a differentiating regional factor — and a target for Beijing.</div></div>
+      <div class="tl-item"><div class="tl-date">Feb 2025</div><div class="tl-body"><strong>Rubio visits Guatemala City.</strong> Explicitly praises the Taiwan relationship; pledges Washington will facilitate Taiwanese investment. Signals U.S. treats Guatemala as a priority Taiwan ally.</div></div>
+      <div class="tl-item"><div class="tl-date">Jun 2025</div><div class="tl-body"><strong>Arévalo travels to Taipei</strong> for a five-day state visit. Signs a letter of intent on semiconductor cooperation. Visits TSMC and Hsinchu Science Park. Bilateral relationship publicly reaffirmed at the highest level.</div></div>
+      <div class="tl-item"><div class="tl-date">2025–26</div><div class="tl-body"><strong>Chinese legislative junkets accelerate.</strong> Multi-party 2025 delegation documented; second trip in planning for early 2026. Huawei infrastructure expansion continues. Lobbyist networks active across commercial and political sectors.</div></div>
+      <div class="tl-item"><div class="tl-date">Jan 2028</div><div class="tl-body"><strong>New Guatemalan government takes power.</strong> PRC strategy is calibrated to this transition. All current influence operations are pre-positioning for a new administration's first 100 days — when a diplomatic flip is most executable.</div></div>
+    </div>
+  </div>
+
+  <!-- TCO / ADVERSARY THREATS -->
+  <div class="intel-section">
+    <div class="section-head">
+      <span class="sec-num">02</span>
+      <h3 class="sec-title">TCO &amp; Adversary Threat Environment</h3>
+      <span class="sec-badge">TCOs · Transit State</span>
+    </div>
+
+    <div class="alert-banner" style="margin-bottom:20px;">
+      <div class="alert-tag">Active Operations</div>
+      <div class="alert-text">Guatemala is a primary cocaine transit corridor between South America and Mexico, with an estimated 54 distinct criminal groups operating nationally — most under contract to or supplying Mexican cartels. The Sinaloa vs. CJNG proxy war that has devastated Ecuador is actively penetrating Guatemala's western and northern border regions. MS-13 displacement from El Salvador's crackdown since 2022 has pushed thousands of gang members into Guatemala, compounding an already saturated criminal landscape.</div>
+    </div>
+
+    <div class="card-grid">
+      <div class="threat-card red">
+        <div class="card-actor-row">
+          <span class="card-actor">Sinaloa · CJNG · Gulf Cartel</span>
+          <span class="card-status-pill pill-red">FTO Designated</span>
+        </div>
+        <div class="card-title">Mexican Cartel Transit Networks — Petén, Alta Verapaz, Zacapa</div>
+        <div class="card-body">Drug trafficking in Guatemala is controlled primarily by Mexican cartels operating in border regions. Sinaloa dominates eastern routes through Zacapa and Alta Verapaz; CJNG and the Gulf Cartel compete for western routes through Petén and the Chiapas border. Los Huistas — a Guatemalan DTO — served as a critical Sinaloa supply link, moving multi-ton cocaine shipments through Guatemala into Mexico until its leadership was arrested and extradited in 2025. State corruption at all levels of law enforcement, customs, and the judiciary facilitates cartel operations and directly constrains U.S. counter-narcotics engagement.</div>
+        <div class="card-stat-row">
+          <span class="card-stat-num">54</span>
+          <span class="card-stat-label">Distinct criminal groups operating in Guatemala</span>
+        </div>
+        <div class="tag-row"><span class="domain-tag">Sinaloa</span><span class="domain-tag">CJNG</span><span class="domain-tag">Transit Corridor</span></div>
+      </div>
+
+      <div class="threat-card red">
+        <div class="card-actor-row">
+          <span class="card-actor">MS-13 · Barrio 18</span>
+          <span class="card-status-pill pill-red">FTO Designated · Expanding</span>
+        </div>
+        <div class="card-title">MS-13 Displacement — El Salvador Blowback</div>
+        <div class="card-body">El Salvador's successful Bukele crackdown since March 2022 has displaced thousands of MS-13 and Barrio 18 members into neighboring Guatemala. MS-13 cliques operating in Guatemala collaborate with the Sinaloa Cartel as methamphetamine distributors and with Los Zetas for route security. MS-13's designation as an FTO in February 2025 extends U.S. terrorist legal authorities into Guatemala's gang landscape — but also raises the profile of Guatemala as a theater in the U.S. counter-terrorism portfolio, adding pressure on the Arévalo government.</div>
+        <div class="tag-row"><span class="domain-tag">MS-13</span><span class="domain-tag">Barrio 18</span><span class="domain-tag">El Salvador Spillover</span></div>
+      </div>
+
+      <div class="threat-card amber">
+        <div class="card-actor-row">
+          <span class="card-actor">Chiapas–Guatemala Cartel</span>
+          <span class="card-status-pill pill-amber">CJNG-Aligned · Active</span>
+        </div>
+        <div class="card-title">Chiapas–Guatemala Cartel — Cross-Border Proxy War</div>
+        <div class="card-body">A CJNG-aligned splinter group — the Chiapas–Guatemala Cartel, led by Walfre Donaldo Calderón Calderón — has emerged as a direct combatant in the Sinaloa–CJNG proxy war operating across the Río Suchiate and Río Usumacinta border zone. This cartel's cross-border operations bring the full brutality of Mexico's cartel war directly into Guatemalan territory, with 2026 executions documented in border municipalities. Guatemala's northern and western border regions are now active theaters in a conflict that has geopolitical significance far beyond drug enforcement.</div>
+        <div class="tag-row"><span class="domain-tag">Chiapas Border</span><span class="domain-tag">CJNG Proxy</span><span class="domain-tag">2026 Active</span></div>
+      </div>
+
+      <div class="threat-card amber">
+        <div class="card-actor-row">
+          <span class="card-actor">Tren de Aragua · Venezuela</span>
+          <span class="card-status-pill pill-amber">FTO · Emerging Presence</span>
+        </div>
+        <div class="card-title">Tren de Aragua — TCO Convergence Risk</div>
+        <div class="card-body">TdA, while not yet confirmed at scale in Guatemala, is designated by U.S. intelligence as operating in Mexico, Costa Rica, and Panama — countries bracketing Guatemala's transit corridor. TdA's alliance with CJNG-linked groups (including Los Lobos in Ecuador and Los Tiguerones) and its state linkage to Maduro's Venezuela creates an adversary convergence risk: the same Venezuelan state actor undermining U.S. interests in the Hemisphere is providing organizational infrastructure to TCOs that are penetrating Guatemala's criminal landscape from multiple directions.</div>
+        <div class="tag-row"><span class="domain-tag">Tren de Aragua</span><span class="domain-tag">Venezuela</span><span class="domain-tag">Convergence</span></div>
+      </div>
+    </div>
+
+    <div class="pull-quote">
+      <p>"Guatemala's criminal markets are supported by corrupt state-embedded actors connected across all levels of the state apparatus — the same institutional vulnerability that China's influence operations target through legislative junkets and lobbyist networks."</p>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <div class="intel-section">
+    <div class="section-head">
+      <span class="sec-num">03</span>
+      <h3 class="sec-title">U.S. Counter-Strategy</h3>
+      <span class="sec-badge">REI Recommendations</span>
+    </div>
+    <ul class="rec-list">
+      <li class="rec-item">
+        <div class="rec-num">R–01</div>
+        <div class="rec-body">
+          <div class="rec-title">Make Maintaining Taiwan Recognition Economically Rewarding <span class="rtag rtag-economic">Economic</span><span class="rtag rtag-diplo">Diplomatic</span></div>
+          <div class="rec-detail">Nicaragua's post-flip experience — $51M exports, $1B+ imports, hollowed domestic industry — is the argument, not the lecture. Structure the Taiwan Allies Fund Act ($40M/yr through 2027) to deliver visible, attributable economic benefits to Guatemala contingent on diplomatic continuity. CAFTA preferential terms, DFC investment in Guatemalan infrastructure, and facilitated Taiwanese semiconductor and agri-tech investment make the case that the Taiwan relationship is worth defending on economic grounds alone.</div>
+        </div>
+      </li>
+      <li class="rec-item">
+        <div class="rec-num">R–02</div>
+        <div class="rec-body">
+          <div class="rec-title">Replace Huawei — Fund a Clean Network Alternative <span class="rtag rtag-tech">Tech</span><span class="rtag rtag-security">Security</span></div>
+          <div class="rec-detail">The U.S. cannot ask Guatemala to exclude Huawei without offering a financed alternative. DFC and allied capital (Ericsson, Nokia, Samsung) should co-fund a Clean Network buildout price-competitive with Huawei at point of purchase. Guatemala is small enough that a decisive U.S. telecom financing commitment could close the Huawei pathway within a single budget cycle. Telecom infrastructure is diplomatic infrastructure.</div>
+        </div>
+      </li>
+      <li class="rec-item">
+        <div class="rec-num">R–03</div>
+        <div class="rec-body">
+          <div class="rec-title">Counter-Program the Legislative Junket Pipeline <span class="rtag rtag-diplo">Diplomatic</span><span class="rtag rtag-security">Security</span></div>
+          <div class="rec-detail">China's sponsored congressional trips are a soft influence investment that works because the U.S. does not adequately counter-program it. CODEL visits to Guatemala, IRI/NDI legislative exchange programs, and congressional fellowships in Washington for Guatemalan legislators expose the same target population to U.S. governance and institutions. The Taiwan Allies Fund Act provides authorization; the Embassy Guatemala City should be directing this at every incoming legislative class.</div>
+        </div>
+      </li>
+      <li class="rec-item">
+        <div class="rec-num">R–04</div>
+        <div class="rec-body">
+          <div class="rec-title">Pre-Position Relationships for the 2028 Transition <span class="rtag rtag-diplo">Diplomatic</span></div>
+          <div class="rec-detail">China's strategy is calibrated to the 2028 electoral transition. U.S. strategy should be also. Every leading presidential candidate across Guatemalan parties should have direct, substantive relationship with U.S. Embassy principals, have visited Washington, and received clear private communication that diplomatic continuity with Taiwan is a U.S. priority with real economic consequences. This is what China is already doing — and what the U.S. has failed to do in every prior Central American flip.</div>
+        </div>
+      </li>
+      <li class="rec-item">
+        <div class="rec-num">R–05</div>
+        <div class="rec-body">
+          <div class="rec-title">Build Guatemala's Port Capacity on U.S. Terms <span class="rtag rtag-economic">Economic</span><span class="rtag rtag-security">Security</span></div>
+          <div class="rec-detail">Guatemala's Pacific and Caribbean port infrastructure constrains export competitiveness — and USACE has already been identified as a potential modernization partner. The U.S. should fund a USACE port assessment and a competitive DFC offer before China presents one as part of a BRI accession package. A country whose exports flow through U.S.-financed port infrastructure has a structural economic interest in maintaining the relationship that built it. Port infrastructure is diplomatic architecture.</div>
+        </div>
+      </li>
+    </ul>
+  </div>
+
+  <div class="alert-banner green" style="margin-top:40px;">
+    <div class="alert-tag">Asset</div>
+    <div class="alert-text">Guatemala's Taiwan relationship is a demonstrated example of a Latin American country sustaining diplomatic solidarity against sustained Chinese pressure across multiple administrations. Arévalo's June 2025 Taipei visit — a left-of-center president who might have hedged — signals that Guatemala's Taiwan commitment is genuine, not merely inherited. Taiwan's track record as a development partner (8 active ICDF projects, $1B in Guatemalan imports over 30 years) gives Guatemala's political class a real economic argument to defend. The U.S. job is to reinforce, not rescue.</div>
+  </div>
+
+  <div class="assessment">
+    <p>Guatemala is not yet a lost cause — it is the exact scenario where consistent U.S. investment in the relationship, structured economic incentives, and aggressive counter-programming of China's influence operations could hold the line through the 2028 transition. The pattern is clear from five prior Central American flips: the tipping point comes not from a single dramatic offer but from years of accumulated exposure, elite cultivation, and gradual normalization of Chinese engagement in the political mainstream. That normalization process is already underway. The U.S. response must be proportional to the threat timeline — measured in electoral cycles, not fiscal years.</p>
+  </div>
+
+</div>
+</div>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="footer-brand">Rare Earth Institute · Arlington, Virginia</div>
+  <div class="footer-meta">Country Intelligence Series · June 2026 · Research current through June 10, 2026</div>
+</footer>
+
+<script>
+function switchCountry(country) {
+  document.querySelectorAll('.country-page').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.country-btn').forEach(b => b.classList.remove('active'));
+  document.getElementById('page-' + country).classList.add('active');
+  const order = ['ecuador','bolivia','guatemala'];
+  document.querySelectorAll('.country-btn')[order.indexOf(country)].classList.add('active');
+  document.querySelector('.country-selector').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  window.scrollTo({ top: document.querySelector('.country-selector').offsetTop - 56, behavior: 'smooth' });
+}
+</script>
+</body>
+</html>
